@@ -158,6 +158,14 @@ header .btn-plein{background:var(--logo-rose);color:var(--logo-fonce)}
 .hero .btn-plein{background:var(--logo-rose);color:var(--logo-fonce)}
 .hero .btn-ligne{border-color:var(--creme);color:var(--creme)}
 .hero .tel{background:#2B0F1C}
+.histoire{background:var(--creme);padding:56px 0}
+.histoire .wrap{max-width:760px}
+.histoire blockquote{margin:0;font-size:1.25rem;line-height:1.5;color:var(--bordeaux);font-style:normal}
+.histoire-signature{display:block;margin-top:14px;font-size:.85rem;color:var(--texte-doux)}
+.ce-que-tu-repars-avec{background:var(--creme-2)}
+.ce-que-tu-repars-avec .liste-benefices{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.ce-que-tu-repars-avec .liste-benefices li{display:flex;gap:10px;font-size:1.02rem;color:var(--texte)}
+.ce-que-tu-repars-avec .liste-benefices li::before{content:"✓";color:var(--bordeaux);font-weight:700}
 .probleme{background:var(--blush)}
 .pourquoi-postpartum{background:var(--bleu-pale)}
 .pourquoi-postpartum .contenu{max-width:760px}
@@ -458,7 +466,7 @@ footer .mention{text-align:center;max-width:760px;margin-left:auto;margin-right:
 <style>
 /* ===== Harmonisation : beige et bordeaux ===== */
 /* Harmonisation commune */
-.probleme h2,.pour-qui h2,.pourquoi-postpartum h2,.programme h2,.parcours h2,.doulas h2,.tarifs h2,.faq h2{color:var(--bordeaux);font-weight:400}
+.probleme h2,.pour-qui h2,.pourquoi-postpartum h2,.programme h2,.parcours h2,.ce-que-tu-repars-avec h2,.doulas h2,.tarifs h2,.faq h2{color:var(--bordeaux);font-weight:400}
 .programme h3,.prog h3,.doulas .carte-doula h3,.faq h3{color:var(--bordeaux)}
 .parcours .lead strong{color:var(--bordeaux)}
 .probleme h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
@@ -505,7 +513,7 @@ summary:focus-visible{border-radius:6px}
 /* ===== Choix de Justine (couleurs des titres, pied de page) ===== */
 /* Couleurs : titres bordeaux, textes bleu foncé (= bouton Rejoindre) */
 .probleme h2,.pour-qui h2,.pourquoi-postpartum h2,.programme h2{color:var(--bordeaux)!important}
-.probleme .citations p,.probleme .reponse,.programme .lead,.pourquoi-postpartum .lead{color:var(--soia-bleu-action,#4A64A8)!important}
+.probleme .citations p,.probleme .reponse,.programme .lead,.pourquoi-postpartum .lead,.ce-que-tu-repars-avec .lead{color:var(--soia-bleu-action,#4A64A8)!important}
 .pour-qui .liste li{color:#6D213B!important}
 .programme h3{color:var(--soia-bleu-action,#4A64A8)!important}
 .programme .trois p{color:var(--bordeaux)!important}
@@ -550,8 +558,8 @@ footer :focus-visible{outline-color:var(--focus-ring)}
   <section class="hero">
     <div class="wrap">
       <div class="titre">
-        <h1>Des femmes comme toi, <em>des doulas pour vous accompagner.</em></h1>
-        <p class="lead">Enceinte, tu as besoin de te sentir entourée, pas noyée dans une foule ou un flot d'informations. Ici, un tout petit groupe de futures mamans est accompagné par deux doulas, où que tu sois, au plus proche de tes besoins réels.</p>
+        <h1>Accompagner la grossesse <em>pour mieux préparer le post-partum.</em></h1>
+        <p class="lead">Soïa Village, c'est un petit groupe de futures mamans qui accouchent le même mois que toi, un accompagnement complet par deux doulas : ton corps, tes émotions, ton entourage. Et parce qu'on va jusqu'au bout, on prépare avec toi ton post-partum, pour qu'il soit à ton image, prêt pour l'arrivée de bébé.</p>
         <div class="hero-ctas">
           <a href="#tarifs" class="btn btn-plein">Rejoindre le prochain groupe</a>
           <a href="#programmes" class="btn btn-ligne">Découvrir les programmes</a>
@@ -564,6 +572,15 @@ footer :focus-visible{outline-color:var(--focus-ring)}
         </div>
         <span class="apercu">Aperçu illustratif</span>
       </div>
+    </div>
+  </section>
+
+  <section class="histoire">
+    <div class="wrap">
+      <blockquote>
+        « C'est en mettant au monde mes deux filles que j'ai compris à quel point on prépare la naissance, et si peu l'après. »
+        <span class="histoire-signature">Justine, doula et cofondatrice de Soïa Village</span>
+      </blockquote>
     </div>
   </section>
 
@@ -614,7 +631,7 @@ footer :focus-visible{outline-color:var(--focus-ring)}
         <p class="lead">Pour la naissance, tout est prévu. Pour l'après, presque rien.</p>
       </div>
       <div class="contenu">
-        <p>Accompagner le corps et les émotions de la femme enceinte, c'est aussi préparer l'après : plan d'aide, repas, signes qui doivent alerter. On en parle dès la grossesse. <strong>Bump</strong> prépare, <strong>Bloom</strong> continue.</p>
+        <p>Accompagner le corps et les émotions de la femme enceinte, c'est aussi préparer l'après : plan d'aide, repas, ce qui est normal et ce qui ne l'est pas. On en parle dès la grossesse. Avec <strong>Bump</strong> tu prépares ton post-partum, avec <strong>Bloom</strong> tu le vis, bien entourée.</p>
         <div class="encart-doula">
           <span class="eyebrow-mini">Ce que dit la recherche</span>
           <p>La recherche est claire sur un point : le soutien efficace est organisé, pas seulement promis. Un réseau construit à l'avance, avec un relais identifié, des repas prévus et des points réguliers, protège mieux les jeunes mères qu'une disponibilité générale du type « dis-moi si tu as besoin ». C'est aussi ce que recommande la Haute Autorité de Santé : préparer l'entourage dès la grossesse, pas seulement l'accouchement.</p>
@@ -635,24 +652,24 @@ footer :focus-visible{outline-color:var(--focus-ring)}
         <div class="trois">
           <article>
             <h3>Le Village</h3>
-            <p>Un groupe WhatsApp privé avec les femmes qui accouchent le même mois que toi. Nous y sommes présentes du lundi au vendredi. Le week-end, une astreinte est toujours proposée pour les situations qui ne peuvent pas attendre lundi et pour modérer le groupe. En cas d'urgence médicale, appelle le 15.</p>
+            <p>Tu n'es jamais seule avec une inquiétude : un groupe WhatsApp privé avec les femmes qui accouchent le même mois que toi, où nous sommes présentes du lundi au vendredi. Le week-end, une astreinte est assurée pour ce qui ne peut pas attendre lundi. En cas d'urgence médicale, appelle le 15.</p>
           </article>
           <article>
             <h3>Les Rendez-vous</h3>
-            <p>Un live toutes les deux semaines pour transmettre des informations fiables et échanger vraiment avec des doulas qui connaissent concrètement ce que vivent les futures mamans, et des ateliers. Tu reçois le replay si tu n'as pas pu être là.</p>
+            <p>Des réponses fiables, pas des recherches angoissées sur internet : un live toutes les deux semaines avec des doulas qui connaissent concrètement ce que vivent les futures mamans, et des ateliers. Tu reçois le replay si tu n'as pas pu être là.</p>
           </article>
           <article>
             <h3>La Bibliothèque</h3>
-            <p>Des vidéos et des fiches à consulter quand tu veux : mouvement, respiration, chant prénatal, nutrition, post-partum.</p>
+            <p>Une réponse à portée de main, quand tu en as besoin : des vidéos et des fiches sur le mouvement, la respiration, le chant prénatal, la nutrition, le post-partum.</p>
           </article>
 
           <article>
             <h3>Le Temps d'écoute</h3>
-            <p>Un vrai temps pour toi, rien que pour toi : un temps d'écoute individuel avec l'une de nous au début, au milieu et à la fin, et en plus en cours de route si tu en as besoin.</p>
+            <p>Un vrai temps pour toi, rien que pour toi, pas pour le bébé : un temps d'écoute individuel avec l'une de nous au début, au milieu et à la fin, et en plus en cours de route si tu en as besoin.</p>
           </article>
           <article>
             <h3>La Place du co-parent</h3>
-            <p>Ton co-parent est bienvenu. Il devient parent aussi : un live lui est dédié et certains ateliers lui sont ouverts, sans supplément.</p>
+            <p>Ton compagnon impliqué, pas juste spectateur : il devient parent aussi, avec un live qui lui est dédié et certains ateliers ouverts, sans supplément.</p>
           </article>
         </div>
       </div>
@@ -768,6 +785,23 @@ footer :focus-visible{outline-color:var(--focus-ring)}
   </section>
 
   <!-- TÉMOIGNAGES : section à ajouter ici quand les bêta-testeuses auront donné leurs retours -->
+
+  <section class="ce-que-tu-repars-avec">
+    <div class="wrap">
+      <div class="titre">
+        <h2>Ce que tu repars avec</h2>
+        <p class="lead">Pas des promesses vagues. Des choses concrètes, à toi, pour longtemps.</p>
+      </div>
+      <ul class="liste-benefices">
+        <li>Un projet de naissance qui te ressemble.</li>
+        <li>Un post-partum pensé avec toi, à ton image.</li>
+        <li>Un groupe de femmes qui vivent exactement la même chose que toi, au même moment.</li>
+        <li>Des réponses fiables à tes questions, sans avoir à fouiller partout.</li>
+        <li>Un temps d'écoute rien que pour toi, à trois moments clés.</li>
+        <li>Un compagnon impliqué, pas juste spectateur.</li>
+      </ul>
+    </div>
+  </section>
 
   <section class="tarifs" id="tarifs">
     <div class="wrap">
