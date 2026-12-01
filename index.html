@@ -102,6 +102,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:76px}
 .tarif .nom{font-family:"Lora",serif;font-style:italic;font-size:1.6rem;color:var(--prune)}
 .tarif .quand{font-size:.92rem;color:var(--texte-doux);margin-bottom:20px}
 .tarif .prix{font-family:"Lora",serif;font-size:2.2rem;color:var(--prune);line-height:1.1}
+.tarif .mensuel{display:block;font-size:.85rem;color:var(--texte-doux);margin-top:4px}
 .tarif .detail{font-size:.9rem;color:var(--texte-doux);margin:8px 0 26px;flex:1}
 .tarif.vedette{background:var(--prune);border-color:var(--prune)}
 .tarif.vedette .nom,.tarif.vedette .prix{color:var(--creme)}
@@ -195,7 +196,7 @@ header .btn-plein{background:var(--logo-rose);color:var(--logo-fonce)}
 .tarifs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
 .tarif{background:var(--creme);border:0}
 .tarif.vedette{background:var(--logo-rose)}
-.tarif.vedette .nom,.tarif.vedette .prix{color:var(--logo-fonce)}
+.tarif.vedette .nom,.tarif.vedette .prix,.tarif.vedette .mensuel{color:var(--logo-fonce)}
 .tarif.vedette .quand{color:var(--prune)}
 .tarif.vedette .btn-clair{background:var(--logo-fonce);color:var(--creme)}
 .inclus{margin-top:32px;color:#F7EAF0}
@@ -564,7 +565,7 @@ footer :focus-visible{outline-color:var(--focus-ring)}
           <a href="#tarifs" class="btn btn-plein">Rejoindre le prochain groupe</a>
           <a href="#programmes" class="btn btn-ligne">Découvrir les programmes</a>
         </div>
-        <p class="hero-note">Prochain groupe : décembre 2026 · inscriptions jusqu'au 30 novembre</p>
+        <p class="hero-note">Prochain groupe : janvier 2027</p>
       </div>
       <div class="contenu hero-visuel" aria-hidden="true">
         <div class="tel">
@@ -812,20 +813,23 @@ footer :focus-visible{outline-color:var(--focus-ring)}
         <div class="tarifs-grid">
           <article class="tarif">
             <span class="nom">Bump</span>
-            <span class="quand">La grossesse, dès le 3<sup>e</sup> mois · 6&nbsp;mois</span>
-            <span class="prix">490&nbsp;€</span>
+            <span class="quand">La grossesse, dès le 3<sup>e</sup> mois · 4&nbsp;mois</span>
+            <span class="prix">340&nbsp;€</span>
+            <span class="mensuel">ou 89&nbsp;€/mois sur 4 mois (356&nbsp;€)</span>
             <a href="https://buy.stripe.com/3cI3co0oT12K8RxfCG7AI09" class="btn btn-ligne">Choisir Bump</a>
           </article>
           <article class="tarif vedette">
             <span class="nom">Bump puis Bloom <span class="badge-avenir">À venir</span></span>
-            <span class="quand">9&nbsp;mois d'accompagnement</span>
-            <span class="prix">780&nbsp;€</span>
+            <span class="quand">7&nbsp;mois d'accompagnement</span>
+            <span class="prix">595&nbsp;€</span>
+            <span class="mensuel">ou 89&nbsp;€/mois sur 7 mois (623&nbsp;€)</span>
             <span class="indispo">Bientôt disponible</span>
           </article>
           <article class="tarif">
             <span class="nom">Bloom <span class="badge-avenir">À venir</span></span>
             <span class="quand">Le 4<sup>e</sup> trimestre · 3&nbsp;mois</span>
-            <span class="prix">390&nbsp;€</span>
+            <span class="prix">255&nbsp;€</span>
+            <span class="mensuel">ou 89&nbsp;€/mois sur 3 mois (267&nbsp;€)</span>
             <span class="indispo">Bientôt disponible</span>
           </article>
         </div>
