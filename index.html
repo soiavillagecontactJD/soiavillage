@@ -159,6 +159,9 @@ header .btn-plein{background:var(--logo-rose);color:var(--logo-fonce)}
 .hero .btn-ligne{border-color:var(--creme);color:var(--creme)}
 .hero .tel{background:#2B0F1C}
 .probleme{background:var(--blush)}
+.pourquoi-postpartum{background:var(--bleu-pale)}
+.pourquoi-postpartum .contenu{max-width:760px}
+.pourquoi-postpartum .encart-doula{margin-top:40px}
 .probleme .titre{margin-bottom:28px}
 .citations{display:grid;grid-template-columns:1fr 1fr;gap:34px 60px}
 .citations p{font-size:1.55rem;color:var(--logo-fonce)}
@@ -357,7 +360,6 @@ footer .mention{text-align:center;max-width:760px;margin-left:auto;margin-right:
 .mois-detail .mois-champ{font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--texte-doux);font-weight:700;margin:10px 0 3px}
 .mois-detail .mois-champ:first-child{margin-top:0}
 .mois-detail p{font-size:.86rem;line-height:1.5;margin:0 0 2px;color:var(--texte)}
-.mois-detail .mois-intro{font-style:italic;color:var(--texte-doux);margin:0 0 12px}
 </style>
 <style>
   /* ===== Formulaire d'inscription Soïa Village ===== */
@@ -456,7 +458,7 @@ footer .mention{text-align:center;max-width:760px;margin-left:auto;margin-right:
 <style>
 /* ===== Harmonisation : beige et bordeaux ===== */
 /* Harmonisation commune */
-.probleme h2,.pour-qui h2,.programme h2,.parcours h2,.doulas h2,.tarifs h2,.faq h2{color:var(--bordeaux);font-weight:400}
+.probleme h2,.pour-qui h2,.pourquoi-postpartum h2,.programme h2,.parcours h2,.doulas h2,.tarifs h2,.faq h2{color:var(--bordeaux);font-weight:400}
 .programme h3,.prog h3,.doulas .carte-doula h3,.faq h3{color:var(--bordeaux)}
 .parcours .lead strong{color:var(--bordeaux)}
 .probleme h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
@@ -502,8 +504,8 @@ summary:focus-visible{border-radius:6px}
 <style>
 /* ===== Choix de Justine (couleurs des titres, pied de page) ===== */
 /* Couleurs : titres bordeaux, textes bleu foncé (= bouton Rejoindre) */
-.probleme h2,.pour-qui h2,.programme h2{color:var(--bordeaux)!important}
-.probleme .citations p,.probleme .reponse,.programme .lead{color:var(--soia-bleu-action,#4A64A8)!important}
+.probleme h2,.pour-qui h2,.pourquoi-postpartum h2,.programme h2{color:var(--bordeaux)!important}
+.probleme .citations p,.probleme .reponse,.programme .lead,.pourquoi-postpartum .lead{color:var(--soia-bleu-action,#4A64A8)!important}
 .pour-qui .liste li{color:#6D213B!important}
 .programme h3{color:var(--soia-bleu-action,#4A64A8)!important}
 .programme .trois p{color:var(--bordeaux)!important}
@@ -605,6 +607,23 @@ footer :focus-visible{outline-color:var(--focus-ring)}
     </div>
   </section>
 
+  <section class="pourquoi-postpartum">
+    <div class="wrap">
+      <div class="titre">
+        <h2>On prépare un projet de naissance. Pourquoi pas un projet post-partum ?</h2>
+        <p class="lead">Pour la naissance, tout est prévu. Pour l'après, presque rien.</p>
+      </div>
+      <div class="contenu">
+        <p>Accompagner le corps et les émotions de la femme enceinte, c'est aussi préparer l'après : plan d'aide, repas, signes qui doivent alerter. On en parle dès la grossesse. <strong>Bump</strong> prépare, <strong>Bloom</strong> continue.</p>
+        <div class="encart-doula">
+          <span class="eyebrow-mini">Ce que dit la recherche</span>
+          <p>La recherche est claire sur un point : le soutien efficace est organisé, pas seulement promis. Un réseau construit à l'avance, avec un relais identifié, des repas prévus et des points réguliers, protège mieux les jeunes mères qu'une disponibilité générale du type « dis-moi si tu as besoin ». C'est aussi ce que recommande la Haute Autorité de Santé : préparer l'entourage dès la grossesse, pas seulement l'accouchement.</p>
+          <span class="source">Sources : <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9508393/" target="_blank" rel="noopener">Revue systématique, 2022</a> · <a href="https://has-sante.fr/jcms/p_3494113/fr/reperer-et-accompagner-les-femmes-en-situation-de-vulnerabilite-pendant-et-apres-une-grossesse" target="_blank" rel="noopener">Haute Autorité de Santé, 2024</a></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="programme" id="programme">
     <div class="wrap">
       <div class="titre">
@@ -656,8 +675,7 @@ footer :focus-visible{outline-color:var(--focus-ring)}
             <details open>
               <summary><span class="mois-num">01</span><span class="mois-titre">Mon corps, mes ressources</span><span class="mois-chevron" aria-hidden="true">▾</span></summary>
               <div class="mois-detail">
-                <p class="mois-intro">Le corps de la femme enceinte (bassin, périnée, hormones), comment bouger au quotidien, bien manger, se ressourcer.</p>
-                <p class="mois-champ">Thèmes (2 semaines chacun)</p>
+                <p class="mois-champ">Thèmes</p>
                 <p>Mouvement et respiration · Nutrition</p>
                 <p class="mois-champ">Lives et temps forts</p>
                 <p>Temps d'écoute d'accueil (45 min), vidéos mouvement, découverte du chant prénatal, audios de méditation et relaxation</p>
@@ -668,8 +686,7 @@ footer :focus-visible{outline-color:var(--focus-ring)}
             <details>
               <summary><span class="mois-num">02</span><span class="mois-titre">Mon couple, mon entourage</span><span class="mois-chevron" aria-hidden="true">▾</span></summary>
               <div class="mois-detail">
-                <p class="mois-intro">La sexualité pendant la grossesse et après la naissance, la place du co-parent dans l'alimentation du bébé, la charge mentale, les visites et les limites.</p>
-                <p class="mois-champ">Thèmes (2 semaines chacun)</p>
+                <p class="mois-champ">Thèmes</p>
                 <p>Couple, co-parent et sexualité · Famille, visites et limites</p>
                 <p class="mois-champ">Lives et temps forts</p>
                 <p>Temps d'écoute de mi-parcours, fiche « qui fait quoi » à remplir à deux</p>
@@ -680,8 +697,7 @@ footer :focus-visible{outline-color:var(--focus-ring)}
             <details>
               <summary><span class="mois-num">03</span><span class="mois-titre">La naissance</span><span class="mois-chevron" aria-hidden="true">▾</span></summary>
               <div class="mois-detail">
-                <p class="mois-intro">Le corps pendant la naissance, bouger et soulager les contractions (positions, respiration, voix, massage, rebozo), apprivoiser mes peurs, préparer mon projet de naissance.</p>
-                <p class="mois-champ">Thèmes (2 semaines chacun)</p>
+                <p class="mois-champ">Thèmes</p>
                 <p>Mon corps pendant la naissance et mes peurs · Atelier positions et soulagement des contractions (avec le co-parent)</p>
                 <p class="mois-champ">Lives et temps forts</p>
                 <p>Vidéo chant prénatal, vidéo pour bouger en fin de grossesse, trame du projet de naissance</p>
@@ -692,8 +708,7 @@ footer :focus-visible{outline-color:var(--focus-ring)}
             <details>
               <summary><span class="mois-num">04</span><span class="mois-titre">Le post-partum</span><span class="mois-chevron" aria-hidden="true">▾</span></summary>
               <div class="mois-detail">
-                <p class="mois-intro">La récupération de la mère (repos, périnée, mois d'or), les premières semaines, le sommeil, les émotions : baby blues, dépression post-partum, phobies d'impulsion.</p>
-                <p class="mois-champ">Thèmes (2 semaines chacun)</p>
+                <p class="mois-champ">Thèmes</p>
                 <p>Émotions après la naissance : ce qui est normal, ce qui doit alerter · Mon plan d'aide et ma récupération</p>
                 <p class="mois-champ">Lives et temps forts</p>
                 <p>Temps d'écoute de clôture, atelier batchcooking en vidéo, e-book dépression post-partum</p>
