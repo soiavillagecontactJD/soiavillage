@@ -239,6 +239,17 @@ main{padding:56px 0 96px}
 
   dialogue.querySelector('.fermer').addEventListener('click', function () { dialogue.close(); });
   dialogue.addEventListener('click', function (e) { if (e.target === dialogue) dialogue.close(); });
+
+  // À l'arrivée sur la page, la fenêtre de la dernière case ouverte s'affiche directement.
+  // Un lien du type noel.html#13 ouvre la case du 13 (si elle est déjà ouverte).
+  var cible = parseInt(location.hash.slice(1), 10);
+  var aOuvrir = (cible >= PREMIER_JOUR && cible <= jourOuvert && CASES[cible - PREMIER_JOUR]) ? cible : 0;
+  if (!aOuvrir) {
+    for (var j = Math.min(jourOuvert, DERNIER_JOUR); j >= PREMIER_JOUR; j--) {
+      if (CASES[j - PREMIER_JOUR]) { aOuvrir = j; break; }
+    }
+  }
+  if (aOuvrir) setTimeout(function () { grille.children[aOuvrir - PREMIER_JOUR].click(); }, 500);
 })();
 </script>
 
