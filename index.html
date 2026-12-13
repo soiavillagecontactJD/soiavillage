@@ -547,6 +547,29 @@ footer :focus-visible{outline-color:var(--focus-ring)}
 </style>
 </head>
 <body>
+<!-- BANDEAU 12 DAYS OF CHRISTMAS : reste en ligne jusqu'au 26 décembre 2026 inclus -->
+<a class="bandeau-noel" id="bandeau-noel" href="noel.html">
+  <span class="bandeau-noel__pastille">Nouveau</span>
+  <span><b>12 days of Christmas</b> : une surprise chaque soir jusqu'au 24 décembre <span class="bandeau-noel__fleche" aria-hidden="true">→</span></span>
+</a>
+<style>
+.bandeau-noel{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;background:#6D213B;color:#FFF4F5;text-decoration:none;font-size:.92rem;line-height:1.4;padding:10px 16px;text-align:center}
+.bandeau-noel b{font-family:Lora,Georgia,serif;font-style:italic;font-weight:500;font-size:1.05em;color:#FFD93D}
+.bandeau-noel__pastille{background:#FFB7BA;color:#6D213B;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:3px 10px;border-radius:999px;transform:rotate(-3deg)}
+.bandeau-noel__fleche{display:inline-block;transition:transform .2s ease}
+.bandeau-noel:hover .bandeau-noel__fleche{transform:translateX(4px)}
+.bandeau-noel:hover{background:#4A1F33}
+.bandeau-noel:focus-visible{outline:3px solid #FFD93D;outline-offset:-3px}
+</style>
+<script>(function () {
+  var maintenant = new Date(), bandeau = document.getElementById('bandeau-noel');
+  if (maintenant >= new Date('2026-12-27T00:00:00+01:00')) { bandeau.remove(); return; }
+  // Les 25 et 26 décembre : toutes les cases sont ouvertes, on adapte le texte
+  if (maintenant >= new Date('2026-12-25T00:00:00+01:00')) {
+    bandeau.querySelector('.bandeau-noel__pastille').textContent = 'Encore 2 jours';
+    bandeau.lastElementChild.innerHTML = '<b>12 days of Christmas</b> : toutes les surprises sont ouvertes, profites-en <span class="bandeau-noel__fleche" aria-hidden="true">→</span>';
+  }
+})();</script>
 <header>
   <div class="wrap">
     <nav>
