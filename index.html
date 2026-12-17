@@ -104,6 +104,7 @@ nav{display:flex;align-items:center;justify-content:space-between;height:76px}
 .tarif .quand{font-size:.92rem;color:var(--texte-doux);margin-bottom:20px}
 .tarif .prix{font-family:"Lora",serif;font-size:2.2rem;color:var(--prune);line-height:1.1}
 .tarif .mensuel{display:block;font-size:.85rem;color:var(--texte-doux);margin-top:4px}
+.tarif .prix .unite{font-size:.5em}
 .tarif .detail{font-size:.9rem;color:var(--texte-doux);margin:8px 0 26px;flex:1}
 .tarif.vedette{background:var(--prune);border-color:var(--prune)}
 .tarif.vedette .nom,.tarif.vedette .prix{color:var(--creme)}
@@ -845,8 +846,8 @@ footer :focus-visible{outline-color:var(--focus-ring)}
           <article class="tarif">
             <span class="nom">Bump</span>
             <span class="quand">La grossesse, dès le 3<sup>e</sup> mois · 4&nbsp;mois</span>
-            <span class="prix">340&nbsp;€</span>
-            <span class="mensuel">ou 89&nbsp;€/mois sur 4 mois (356&nbsp;€)</span>
+            <span class="prix">89&nbsp;€<span class="unite">/mois</span></span>
+            <span class="mensuel">pendant 4&nbsp;mois (356&nbsp;€ au total)<br>ou 340&nbsp;€ en une fois</span>
             <div class="bump-cta">
               <div class="choix-paiement">
                 <a href="https://buy.stripe.com/dRmbIU1sX6n41p576a7AI0a" class="choix-option">En une fois<strong>340&nbsp;€</strong></a>
@@ -858,15 +859,15 @@ footer :focus-visible{outline-color:var(--focus-ring)}
           <article class="tarif vedette">
             <span class="nom">Bump puis Bloom <span class="badge-avenir">À venir</span></span>
             <span class="quand">7&nbsp;mois d'accompagnement</span>
-            <span class="prix">595&nbsp;€</span>
-            <span class="mensuel">ou 89&nbsp;€/mois sur 7 mois (623&nbsp;€)</span>
+            <span class="prix">89&nbsp;€<span class="unite">/mois</span></span>
+            <span class="mensuel">pendant 7&nbsp;mois (623&nbsp;€ au total)<br>ou 595&nbsp;€ en une fois</span>
             <span class="indispo">Bientôt disponible</span>
           </article>
           <article class="tarif">
             <span class="nom">Bloom <span class="badge-avenir">À venir</span></span>
             <span class="quand">Le 4<sup>e</sup> trimestre · 3&nbsp;mois</span>
-            <span class="prix">255&nbsp;€</span>
-            <span class="mensuel">ou 89&nbsp;€/mois sur 3 mois (267&nbsp;€)</span>
+            <span class="prix">89&nbsp;€<span class="unite">/mois</span></span>
+            <span class="mensuel">pendant 3&nbsp;mois (267&nbsp;€ au total)<br>ou 255&nbsp;€ en une fois</span>
             <span class="indispo">Bientôt disponible</span>
           </article>
         </div>
